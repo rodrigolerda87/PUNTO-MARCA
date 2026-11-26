@@ -1,0 +1,6 @@
+{
+  "name": "Punto. — Identidad Visual & Brandboard",
+  "description": "Diseño de marca, logotipo y brandboard interactivo para Punto. Servicios Eléctricos de Rodrigo Lerda.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
